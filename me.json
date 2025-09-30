@@ -1,0 +1,219 @@
+{
+  "comments": {},
+  "likes": {},
+  "users": {},
+  "videos": {
+    "video01": {
+      "description": "Learn the foundational structure of any web page with HTML.",
+      "thumbnail": "https://img.youtube.com/vi/pQN-pnXPa-w/hqdefault.jpg",
+      "title": "Introduction to HTML & Structure of a Web Page",
+      "topic": "HTML",
+      "youtubeId": "pQN-pnXPa-w"
+    },
+    "video02": {
+      "description": "Understand the building blocks of HTML: elements, tags, and attributes.",
+      "thumbnail": "https://img.youtube.com/vi/kqtD5dpn9C8/hqdefault.jpg",
+      "title": "HTML Elements, Tags, and Attributes",
+      "topic": "HTML",
+      "youtubeId": "kqtD5dpn9C8"
+    },
+    "video03": {
+      "description": "Master text formatting with headings, paragraphs, and other text elements.",
+      "thumbnail": "https://img.youtube.com/vi/pQN-pnXPa-w/hqdefault.jpg",
+      "title": "Headings, Paragraphs, and Text Formatting",
+      "topic": "HTML",
+      "youtubeId": "pQN-pnXPa-w"
+    },
+    "video04": {
+      "description": "Organize content effectively using ordered, unordered, and definition lists.",
+      "thumbnail": "https://img.youtube.com/vi/kqtD5dpn9C8/hqdefault.jpg",
+      "title": "Lists: Ordered, Unordered, and Definition Lists",
+      "topic": "HTML",
+      "youtubeId": "kqtD5dpn9C8"
+    },
+    "video05": {
+      "description": "Create hyperlinks and build navigation menus for your website.",
+      "thumbnail": "https://img.youtube.com/vi/pQN-pnXPa-w/hqdefault.jpg",
+      "title": "Links and Navigation Menus",
+      "topic": "HTML",
+      "youtubeId": "pQN-pnXPa-w"
+    },
+    "video06": {
+      "description": "Embed images, videos, and other media to enrich your web pages.",
+      "thumbnail": "https://img.youtube.com/vi/kqtD5dpn9C8/hqdefault.jpg",
+      "title": "Images, Videos, and Media Embedding",
+      "topic": "HTML",
+      "youtubeId": "kqtD5dpn9C8"
+    },
+    "video07": {
+      "description": "Build interactive forms to collect user data with inputs, buttons, and labels.",
+      "thumbnail": "https://img.youtube.com/vi/pQN-pnXPa-w/hqdefault.jpg",
+      "title": "HTML Forms: Inputs, Buttons, and Labels",
+      "topic": "HTML",
+      "youtubeId": "pQN-pnXPa-w"
+    },
+    "video08": {
+      "description": "Learn how to structure and present tabular data on your website.",
+      "thumbnail": "https://img.youtube.com/vi/kqtD5dpn9C8/hqdefault.jpg",
+      "title": "Tables: Structure and Styling Basics",
+      "topic": "HTML",
+      "youtubeId": "kqtD5dpn9C8"
+    },
+    "video09": {
+      "description": "Improve your site's structure and SEO with semantic HTML elements.",
+      "thumbnail": "https://img.youtube.com/vi/pQN-pnXPa-w/hqdefault.jpg",
+      "title": "Semantic HTML: Sections, Articles, and Footer",
+      "topic": "HTML",
+      "youtubeId": "pQN-pnXPa-w"
+    },
+    "video10": {
+      "description": "Discover best practices for writing clean, accessible, and maintainable HTML.",
+      "thumbnail": "https://img.youtube.com/vi/kqtD5dpn9C8/hqdefault.jpg",
+      "title": "HTML Best Practices and Accessibility",
+      "topic": "HTML",
+      "youtubeId": "kqtD5dpn9C8"
+    },
+    "video11": {
+      "description": "A beginner's guide to CSS and how to target HTML elements with selectors.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "Introduction to CSS and Selectors",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video12": {
+      "description": "Understand the fundamental CSS box model: margin, border, padding, and content.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Box Model: Margin, Border, Padding, Content",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video13": {
+      "description": "Learn how to apply colors, backgrounds, and styles to your text.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "Colors, Backgrounds, and Text Styling",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video14": {
+      "description": "Master web typography and integrate custom fonts from Google Fonts.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Fonts, Typography, and Google Fonts Integration",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video15": {
+      "description": "An introduction to creating flexible and powerful layouts with Flexbox.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "Flexbox Layout Basics",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video16": {
+      "description": "Dive deeper into Flexbox with alignment, wrapping, and ordering techniques.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Advanced Flexbox: Alignment, Wrapping, and Ordering",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video17": {
+      "description": "Learn the basics of CSS Grid, a powerful 2D layout system.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "CSS Grid Layout Introduction",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video18": {
+      "description": "Explore advanced grid features for complex and responsive layouts.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Advanced Grid Techniques",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video19": {
+      "description": "Master element positioning with static, relative, absolute, fixed, and sticky.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "Positioning: Static, Relative, Absolute, Fixed, Sticky",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video20": {
+      "description": "Enhance your design with custom borders, shadows, and outlines.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Borders, Shadows, and Outlines",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video21": {
+      "description": "Style elements in specific states using pseudo-classes and pseudo-elements.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "Pseudo-classes and Pseudo-elements",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video22": {
+      "description": "Create engaging user experiences with interactive hover effects.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Hover Effects and Interactive Styling",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video23": {
+      "description": "Add smooth and subtle state changes to your elements with CSS transitions.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "Transitions: Smooth State Changes",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video24": {
+      "description": "Bring your website to life with keyframe animations and movement.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Animations: Keyframes and Movement",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video25": {
+      "description": "Write more maintainable and reusable CSS with custom properties (variables).",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "CSS Variables and Reusability",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video26": {
+      "description": "Build websites that look great on any device using media queries.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Responsive Design with Media Queries",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video27": {
+      "description": "Learn the popular mobile-first approach for responsive web design.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "Mobile-first Design Strategies",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video28": {
+      "description": "Create beautiful color transitions with linear and radial gradients.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Gradients: Linear and Radial",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    },
+    "video29": {
+      "description": "Explore advanced visual effects with CSS masks and clip-paths.",
+      "thumbnail": "https://img.youtube.com/vi/v1e1-R22j-o/hqdefault.jpg",
+      "title": "CSS Masks, Clip-paths, and Advanced Effects",
+      "topic": "CSS",
+      "youtubeId": "v1e1-R22j-o"
+    },
+    "video30": {
+      "description": "Apply your skills to build a mini-website from scratch.",
+      "thumbnail": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg",
+      "title": "Projects & Putting It All Together (Mini Website Example)",
+      "topic": "CSS",
+      "youtubeId": "SqcY0GlETPk"
+    }
+  }
+}
+
+

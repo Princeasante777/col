@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - MXCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+    <div class="quiz-page-container">
+        <header class="quiz-header">
+            <a href="index.html" class="back-link">&larr; Back to Course</a>
+            <h1 id="quiz-title">Lesson Quiz</h1>
+        </header>
+
+        <main id="quiz-main-content">
+            <div id="quiz-container" class="quiz-container">
+                <!-- Quiz questions will be dynamically inserted here -->
+            </div>
+            <button id="submit-quiz-btn">Submit Answers</button>
+            <div id="results-container" class="results-container">
+                <!-- Quiz results will be shown here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Firebase SDK (needed for user info if you extend it later) -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-database-compat.js"></script>
+
+    <script src="quiz.js"></script>
+</body>
+</html>

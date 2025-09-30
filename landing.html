@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MXCode - Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MXCode</div>
+        <div class="nav-right">
+            <button id="user-menu-btn" class="user-menu-btn" title="User Menu">
+                <span id="nav-username" class="nav-username"></span>
+                <!-- User Icon SVG -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28px" height="28px">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                </svg>
+            </button>
+            <div id="user-dropdown" class="user-dropdown">
+                <a href="profile.html">Profile</a>
+                <a href="exercises.html">Exercises</a>
+                <a href="#" id="logout-btn">Sign Out</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">MXCode</h1>
+                <p class="hero-tagline">Learn to Code, One Video at a Time.</p>
+                <a href="#video-section" class="hero-btn">Start Learning Now</a>
+            </div>
+        </section>
+
+        <section class="search-container">
+            <input type="text" id="search-bar" placeholder="Search for courses... (e.g., JavaScript, React)">
+        </section>
+
+        <section id="video-section" class="video-grid-container">
+            <div class="loading-spinner">
+                <div></div><div></div><div></div><div></div>
+            </div>
+            <!-- Topic sections and video cards will be dynamically inserted here -->
+        </section>
+
+        <section class="about-section">
+            <h2>About MXCode</h2>
+            <div class="about-content">
+                <p>MXCode is dedicated to providing high-quality, accessible coding education for everyone. Our mission is to break down the barriers to learning technology by offering a vast library of free, practical, and up-to-date coding tutorials.</p>
+                <p>Founded by a passionate developer and educator, MXCode was born from the belief that anyone, anywhere should have the opportunity to build amazing things with code. We are committed to creating a supportive community for learners of all levels.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="social-icons">
+            <a href="https://wa.me/233539573712" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.94A10 10 0 0 0 12 2a10 10 0 0 0-9.94 11.05l-1.06 3.89 4-1.04A10 10 0 0 0 12 22a10 10 0 0 0 7.05-2.95A10 10 0 0 0 19.05 4.94zM12 20.13a8.13 8.13 0 0 1-4.36-1.24l-.31-.18-3.21.84.86-3.12-.2-.32a8.13 8.13 0 0 1 7.22-9.29 8.13 8.13 0 0 1 8.13 8.13A8.13 8.13 0 0 1 12 20.13zM16.4 13.3c-.14-.28-.5-.42-1-.7l-2.38-.95c-.31-.14-.53.14-.7.42l-.84 1 .14.28c.28.56.84 1.4 1.68 2.24s1.68 1.4 2.24 1.68l.28.14 1-.84c.28-.14.56-.31.42-.7l-.95-2.38c-.28-.5-.42-.56-.7-.7z"/></svg></a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg></a>
+            <a href="https://twitter.com" target="_blank" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.585-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.585-.012-4.85-.07c-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.85s.012-3.584.07-4.85c.148-3.227 1.66-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.947s-.014-3.667-.072-4.947c-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.689-.073-4.948-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/></svg></a>
+        </div>
+        <p>&copy; 2024 MXCode. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-database-compat.js"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+    <script src="landing.js"></script>
+</body>
+</html>
